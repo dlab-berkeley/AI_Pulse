@@ -54,6 +54,12 @@ We walk through the AI tools researchers can use today across a whole project: s
 
 Everyone knows how to open a chat window and ask a question. Fewer people know why the same tool can give a sharp answer one day and a careless one the next. In this workshop we look at how these models behave in practice, from long conversations that quietly get worse to a tendency to agree with whoever is asking, and at simple habits that make their answers more reliable. We then go through a handful of named techniques you can apply yourself, such as asking several times and taking the majority, combining specialised agents into one answer, and having one model review another. Participants should leave with practical ways to get better and more trustworthy results from the tools they already use.
 
+### Session 8 (December 8, 2026): AI Quick Productivity Wins
+
+**Wide-view** | [Materials](Workshops/Fall-2026/2026-12-08_AI_Quick_Productivity_Wins/)
+
+To close the semester, we take a lighter look at how AI can quietly take care of small, repetitive things in your day-to-day life, at work and outside it. Many of these take little effort to set up and keep paying off for months. We share a few examples from our own routines, such as an assistant that drafts in your own style, a weekly roundup of new papers and deadlines, a personal library built from saved links, and a helper that keeps a website and CV current, and we talk through what to keep an eye on along the way, from privacy to recording consent. No prior experience is needed. Participants should leave with ideas for what they might hand over in their own lives, and templates to get started.
+
 *More sessions to be announced.*
 
 ---
